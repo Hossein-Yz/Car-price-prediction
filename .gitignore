@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Sensitive information
+.env
+.streamlit/secrets.toml
+
+# Generated evaluation files
+207_largest_errors.csv
+actual_vs_predicted.png
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.zip
+*.rar
